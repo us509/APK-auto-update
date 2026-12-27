@@ -2,7 +2,19 @@
   "appName": "School Hazari",
   "versionCode": 10100,
   "versionName": "1.1",
+  "minVersionCode": 0,
   "apkUrl": "https:\/\/github.com\/us509\/School-Hazri\/releases\/download\/build-52097329018\/School_Hazri_v1.1.apk",
   "changelog": "Bug fixes and improvements.",
-  "force": true
+  "force": true,
+  "noticeOn": false,
+  "noticeTitle": "",
+  "noticeMsg": "",
+  "noticeBtn": "",
+  "noticeUrl": "",
+  "maintenance": false,
+  "maintenanceMsg": "App is under maintenance. Please try again later.",
+  "blocked": true,
+  "blockMsg": "This app has been temporarily blocked.",
+  "blockBtn": "",
+  "blockUrl": ""
 }
