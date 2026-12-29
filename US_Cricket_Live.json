@@ -13,7 +13,7 @@
   "noticeUrl": "",
   "maintenance": false,
   "maintenanceMsg": "App is under maintenance. Please try again later.",
-  "blocked": false,
+  "blocked": true,
   "blockMsg": "This app has been temporarily blocked.",
   "blockBtn": "",
   "blockUrl": ""
